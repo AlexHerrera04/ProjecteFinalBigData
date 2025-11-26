@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Pàgina 1 - Països</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+     <div class="layout">
+        <div class="side">
+            <img src="{{ url_for('static', filename='16915662020870.jpg') }}" alt="Foto 1">
+            <img src="{{ url_for('static', filename='alcaraz-roland-garros-2024-trophy.jpg') }}" alt="Foto 2">
+        </div>
+    <div class="container">
+        <h1>Selecciona un país</h1>
+        <form method="POST">
+            <select name="country">
+                {% for country in countries %}
+                    <option value="{{country}}">{{country}}</option>
+                {% endfor %}
+            </select>
+            <input type="submit" value="Mostrar dades">
+        </form>
+
+        {% if country_info %}
+            <h2>Dades del país seleccionat:</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Variable</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for key, value in country_info.items() %}
+                        <tr>
+                            <td>{{key}}</td>
+                            <td>{{value}}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        {% endif %}
+
+        <p><a href="/filter">Anar a la pàgina 2</a></p>
+    </div>
+    <div class="side">
+            <img src="{{ url_for('static', filename='250511_EA010032.jpg') }}" alt="Foto 3">
+            <img src="{{ url_for('static', filename='cZGZ4DMq_400x400.jpg') }}" alt="Foto 4">
+        </div>
+</body>
+</html>
+
+
+
+
+

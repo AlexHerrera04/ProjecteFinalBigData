@@ -1,0 +1,127 @@
+/* Estil general de la pàgina */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Layout amb tres columnes: esquerra, centre, dreta */
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 40px;
+}
+
+/* Columna lateral amb fotos */
+.side {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* reparteix les imatges verticalment */
+    height: 90vh; /* ocupa gairebé tota l’alçada de la finestra */
+}
+
+.side img {
+    flex: 1; /* cada imatge ocupa espai proporcional */
+    width: auto; /* deixa que l’ample s’ajusti */
+    max-width: 250px; /* límit opcional per no fer-les massa amples */
+    object-fit: cover; /* ajusta la imatge sense deformar */
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.side img:hover {
+    transform: scale(1.05);
+}
+
+/* Contenidor central */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Títols */
+h1, h2 {
+    color: #0072ff;
+    margin-bottom: 20px;
+}
+
+/* Formularis */
+form {
+    margin-bottom: 30px;
+}
+
+select, input[type="number"], input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input[type="submit"] {
+    background-color: #00c6ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #0072ff;
+}
+
+/* Taules */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+/* Enllaços */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #00c6ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Llistes */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #e0f7fa;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
